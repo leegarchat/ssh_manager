@@ -33,6 +33,18 @@ It is **not** a professional monstrous software suite like Termius, mRemoteNG, o
 * **Mouse Support** : Fully supports mouse clicks to select servers and select input fields.
 * **Copy & Paste** : Full support of clipboard pasting (`Ctrl+V` on Windows, `Ctrl+Shift+V` on Linux) for quick input of passwords and paths.
 
+<details>
+  <summary>Screenshots</summary>
+
+![1781394507029](image/README_RU/1781394507029.png)
+![1781394519892](image/README_RU/1781394519892.png)
+![1781394546703](image/README_RU/1781394546703.png)
+![1781394565407](image/README_RU/1781394565407.png)
+![1781394578152](image/README_RU/1781394578152.png)
+![1781394627006](image/README_RU/1781394627006.png)
+![1781394588469](image/README_RU/1781394588469.png)
+</details>
+
 ### How to Build?
 
 You need the Rust compiler installed (`rustup`) along with your OS build dependencies.
